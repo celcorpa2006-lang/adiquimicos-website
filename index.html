@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADIQUIMICOS</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+
+body{background:#0b0f0c;color:#fff;}
+
+/* NAV */
+nav{
+display:flex;
+justify-content:space-between;
+padding:15px 10%;
+background:#000;
+position:sticky;
+top:0;
+z-index:1000;
+}
+nav a{color:#fff;margin-left:20px;text-decoration:none;}
+nav img{height:40px;}
+
+/* HERO */
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e');
+background-size:cover;
+display:flex;
+align-items:center;
+padding:0 10%;
+}
+.hero h1{color:#00a86b;font-size:3rem;}
+.hero p{margin:20px 0;}
+.btn{background:#00a86b;padding:12px 25px;border-radius:30px;color:white;text-decoration:none;}
+
+section{padding:80px 10%;text-align:center;}
+.section-title{color:#00a86b;font-size:2rem;margin-bottom:20px;}
+
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.card{background:#111;padding:20px;width:300px;border-radius:15px;}
+.img{width:100%;border-radius:10px;margin-top:10px;}
+
+input, select{
+padding:10px;
+margin:5px;
+width:80%;
+border-radius:10px;
+border:none;
+}
+
+footer{background:black;text-align:center;padding:20px;}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<img src="logo.png">
+<div>
+<a href="#productos">Productos</a>
+<a href="#empresas">Empresas</a>
+<a href="#urea">¿Qué es la urea?</a>
+<a href="#compra">Comprar</a>
+<a href="#contacto">Contacto</a>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<h1>La mejor urea automotriz del Caribe</h1>
+<p>Soluciones completas para tu motor y negocio</p>
+<a href="#productos" class="btn">Explorar</a>
+</div>
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos">
+<h2 class="section-title">Productos</h2>
+<div class="cards">
+<div class="card">
+<h3>Urea Automotriz</h3>
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2" class="img">
+<p>Reduce emisiones contaminantes y mejora el rendimiento del motor diésel.</p>
+</div>
+
+<div class="card">
+<h3>Lubricantes</h3>
+<img src="https://images.unsplash.com/photo-1581091870622-1e7c7b2d2d7c" class="img">
+<p>Mayor protección y vida útil del motor.</p>
+</div>
+
+<div class="card">
+<h3>Aditivos</h3>
+<img src="https://images.unsplash.com/photo-1597764699510-0e42c3e0b2c3" class="img">
+<p>Optimización del consumo y desempeño.</p>
+</div>
+</div>
+</section>
+
+<!-- EMPRESAS -->
+<section id="empresas">
+<h2 class="section-title">Soluciones para Empresas</h2>
+
+<p>Selecciona tu tipo de negocio:</p>
+
+<select>
+<option>Taller</option>
+<option>Transportista</option>
+<option>Distribuidor</option>
+<option>Empresa logística</option>
+</select>
+
+<p>¿Qué ofrecemos?</p>
+
+<div class="cards">
+<div class="card">
+<h3>Presentaciones</h3>
+<p>Galones, canecas y suministro a gran escala.</p>
+</div>
+
+<div class="card">
+<h3>Beneficios</h3>
+<p>Reducción de costos operativos y mayor eficiencia.</p>
+</div>
+
+<div class="card">
+<h3>Entrega</h3>
+<p>Domicilio o recogida en punto físico.</p>
+</div>
+</div>
+</section>
+
+<!-- QUE ES LA UREA -->
+<section id="urea">
+<h2 class="section-title">¿Qué es la urea?</h2>
+<p>
+La urea automotriz es un líquido utilizado en vehículos diésel con tecnología SCR,
+que permite reducir las emisiones contaminantes. Su uso es obligatorio en muchos
+vehículos modernos y contribuye al cuidado del medio ambiente.
+</p>
+
+<p>
+Beneficios:
+✔ Reduce emisiones  
+✔ Mejora el rendimiento  
+✔ Protege el sistema del motor  
+</p>
+</section>
+
+<!-- FUNDADORES -->
+<section>
+<h2 class="section-title">Nuestro Fundador</h2>
+<p>
+ADIQUIMICOS nace del esfuerzo y dedicación de su fundador,
+quien inició desde cero y hoy representa una empresa sólida en el mercado.
+</p>
+</section>
+
+<!-- COMPRA -->
+<section id="compra">
+<h2 class="section-title">Compra directa</h2>
+
+<p>Sigue estos pasos:</p>
+
+<form>
+<input type="text" placeholder="Nombre completo"><br>
+<input type="text" placeholder="Tipo de negocio"><br>
+
+<select>
+<option>Urea Automotriz</option>
+<option>Lubricante</option>
+<option>Aditivo</option>
+</select><br>
+
+<select>
+<option>1 Galón</option>
+<option>5 Galones</option>
+<option>20 Litros</option>
+</select><br>
+
+<select>
+<option>Recoger en tienda</option>
+<option>Domicilio</option>
+</select><br>
+
+<input type="text" placeholder="Dirección"><br>
+
+<button class="btn">Enviar pedido</button>
+</form>
+
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+<h2 class="section-title">Contacto</h2>
+<p>📍 Barranquilla, Colombia</p>
+<p>📞 +57 300 123 4567</p>
+<p>📧 adiquimicos@gmail.com</p>
+</section>
+
+<footer>
+<p>© ADIQUIMICOS 2026</p>
+</footer>
+
+</body>
+</html>
